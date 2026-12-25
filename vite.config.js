@@ -1,8 +1,8 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 
-// base "./" lets the build work on GitHub Pages under any repo name
+// Site is served from https://<user>.github.io/invitation/
 export default defineConfig({
   plugins: [react()],
-  base: "./",
+  base: "/invitation/",
 });

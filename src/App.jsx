@@ -109,7 +109,7 @@ function useCountdown() {
 function Mantra() {
   return (
     <div className="ganesh-wrap">
-      <img className="ganesh" src="ganesh.png" alt="Lord Ganesha" />
+      <img className="ganesh" src={`${import.meta.env.BASE_URL}ganesh.png`} alt="Lord Ganesha" />
       <div className="mantra">
         {MANTRA_HI.map((line) => (
           <div key={line}>{line}</div>
@@ -149,7 +149,7 @@ export default function App() {
       {!coverGone && (
         <div className={`cover${coverGone ? " open" : ""}`} id="cover">
           <div className="ganesh-wrap cover-top">
-            <img className="ganesh" src="ganesh.png" alt="Lord Ganesha" />
+            <img className="ganesh" src={`${import.meta.env.BASE_URL}ganesh.png`} alt="Lord Ganesha" />
             <div className="mantra">
               {MANTRA_HI.map((line) => (
                 <div key={line}>{line}</div>
@@ -170,7 +170,7 @@ export default function App() {
           >
             <div className="letter" aria-hidden="true">
               <div className="ltitle">
-                <img className="tico" src="musicians.png" alt="" />
+                <img className="tico" src={`${import.meta.env.BASE_URL}musicians.png`} alt="" />
                 <div>
                   <div className="lt">Mehndi Invitation</div>
                   <div className="ln">of Vanshika</div>
@@ -240,7 +240,7 @@ export default function App() {
 
           <article className="etile reveal">
             <div className="eicon">
-              <img src="musicians.png" alt="" className="dhol-img" />
+              <img src={`${import.meta.env.BASE_URL}musicians.png`} alt="" className="dhol-img" />
             </div>
             <h3>Mehndi &amp; Dinner</h3>
             <div className="edate">Friday, 29 January 2027</div>
