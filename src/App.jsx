@@ -1,6 +1,7 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 
 const TARGET = new Date("2027-01-29T19:00:00+05:30").getTime();
+const AUDIO_SRC = `${import.meta.env.BASE_URL}audio/waheguru.mp3`;
 const MAPS_URL =
   "https://www.google.com/maps/search/?api=1&query=Radha+Palace+Aggarwal+Fun+City+Mall+Karkardooma+Delhi+110032";
 const MANTRA_HI = [
@@ -124,17 +125,35 @@ export default function App() {
   const [opened, setOpened] = useState(false); // details page is revealed
   const [coverGone, setCoverGone] = useState(false);
   const [showShower, setShowShower] = useState(false);
+  const [isPlaying, setIsPlaying] = useState(false);
+  const audioRef = useRef(null);
   const countdown = useCountdown();
+
+  useEffect(() => {
+    const audio = audioRef.current;
+    if (!audio) return;
+    audio.volume = 0.5;
+    if (isPlaying) {
+      audio.play().catch(() => setIsPlaying(false));
+    } else {
+      audio.pause();
+    }
+  }, [isPlaying]);
 
   function openInvite() {
     if (opening) return;
     setOpening(true);
     setShowShower(true);
+    setIsPlaying(true);
     setTimeout(() => setShowShower(false), 10000);
     setTimeout(() => {
       setCoverGone(true);
       setOpened(true);
     }, 5600);
+  }
+
+  function toggleAudio() {
+    setIsPlaying((prev) => !prev);
   }
 
   function onKey(e) {
@@ -146,6 +165,8 @@ export default function App() {
 
   return (
     <div className={`page${opened ? " revealed" : ""}`}>
+      <audio ref={audioRef} src={AUDIO_SRC} preload="auto" loop />
+
       {!coverGone && (
         <div className={`cover${coverGone ? " open" : ""}`} id="cover">
           <div className="ganesh-wrap cover-top">
@@ -297,6 +318,24 @@ export default function App() {
           </div>
         </main>
       </section>
+
+      <button
+        type="button"
+        className="music-btn"
+        onClick={toggleAudio}
+        aria-label={isPlaying ? "Pause background music" : "Play background music"}
+      >
+        {isPlaying ? (
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <rect x="6" y="4" width="4" height="16" rx="1" />
+            <rect x="14" y="4" width="4" height="16" rx="1" />
+          </svg>
+        ) : (
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M8 5v14l11-7z" />
+          </svg>
+        )}
+      </button>
     </div>
   );
 }

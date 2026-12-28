@@ -13,6 +13,10 @@
   padding: 0;
 }
 
+html {
+  overflow-x: hidden;
+}
+
 body {
   font-family: Georgia, "Times New Roman", serif;
   color: var(--rose);
@@ -24,6 +28,11 @@ body {
 }
 
 /* ---------- Page ---------- */
+.page:not(.revealed) {
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+}
 .page.revealed {
   background-image: none;
 }
@@ -562,6 +571,32 @@ body {
   font-family: Georgia, serif;
   font-style: italic;
   font-size: 15px;
+}
+
+/* ---------- Floating music button ---------- */
+.music-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(249, 231, 176, 0.7);
+  background: var(--rose);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(138, 44, 82, 0.35);
+  z-index: 20;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+.music-btn:hover {
+  transform: scale(1.06);
+}
+.music-btn:active {
+  transform: scale(0.95);
 }
 
 @media (max-width: 420px) {

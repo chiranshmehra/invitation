@@ -1,8 +1,8 @@
-// Gives each invitation its own folder, e.g. /invitation/vanshika-invitatioin/
+// Gives each invitation its own folder, e.g. /invitation/vanshika-invitation/
 // Every page loads the same built app; it reads its own content from the URL.
 import { copyFileSync, mkdirSync } from "node:fs";
 
-const invitations = ["vanshika-invitatioin"];
+const invitations = ["vanshika-invitation"];
 
 for (const slug of invitations) {
   mkdirSync(`dist/${slug}`, { recursive: true });
