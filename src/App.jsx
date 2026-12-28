@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 
 const TARGET = new Date("2027-01-29T19:00:00+05:30").getTime();
-const AUDIO_SRC = `${import.meta.env.BASE_URL}audio/waheguru.mp3`;
+const AUDIO_SRC = `${import.meta.env.BASE_URL}audio/mehndi.mp3`;
 const MAPS_URL =
   "https://www.google.com/maps/search/?api=1&query=Radha+Palace+Aggarwal+Fun+City+Mall+Karkardooma+Delhi+110032";
 const MANTRA_HI = [
