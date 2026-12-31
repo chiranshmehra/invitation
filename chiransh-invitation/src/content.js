@@ -99,7 +99,7 @@ export const invite = {
       name: "Wedding Day",
       date: "SATURDAY, 30 JANUARY 2027",
       time: "6:00 PM Onwards",
-      venue: "Radha Palace, Unity One Mall, Karkardooma, Delhi - 92",
+      venue: "Radha Palace, Unity One Mall, Karkardooma, Delhi - 32",
       attire: "Traditional Indian Ethnic",
       description:
         "Beneath the sacred floral mandap and echoing bells, witness the union of two souls surrounded by love and timeless blessings.",
