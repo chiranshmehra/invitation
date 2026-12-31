@@ -21,7 +21,7 @@ export const invite = {
   groomFull: "Chiransh Mehra",
   groomLine: "S/o Shri Devender Singh & Smt. Surjeet Kaur",
   brideFull: "Vanshika Chugh",
-  brideLine: "D/o Lt. Shri Narender Chugh & Smt Renu Chugh",
+  brideLine: "D/o Lt. Shri Naresh Chugh & Smt Renu Chugh",
 
   // Elders' blessings section (00:10–00:11)
   eldersEyebrow: "WITH THE BLESSINGS OF",
