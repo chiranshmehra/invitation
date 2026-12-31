@@ -28,7 +28,6 @@ export const invite = {
   eldersTitle: "the elders of both families",
   eldersNames: [
     "Late Sr. Bhola Singh & Late Sdn. Paramjeet Kaur",
-    "Shri. [Maternal Grandfather] & Smt. [Maternal Grandmother]",
   ],
 
   // Countdown + "Good to know" (00:11–00:13)
@@ -48,7 +47,7 @@ export const invite = {
     mapUrl: "https://maps.google.com/?q=Koregaon+Park+Pune+Maharashtra",
     dressLabel: "Dress code",
     dressValue: "Indian Ethnic & Festive",
-    dressSub: "Vibrant hues & royal silks",
+    dressSub: "",
   },
 
   // Carved wooden temple doors story reveal (00:13–00:17)
