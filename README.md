@@ -1,24 +1,18 @@
-# Vanshika's Mehndi Invitation
+# Invitation
 
-A React (Vite) digital invitation for the mehndi night. It opens with a sealed envelope; tapping the seal reveals the details page with a live countdown, event details, dress code, RSVP and host families.
+Digital invitations, one folder per event. Each one is a separate React (Vite) app.
 
-## Run locally
+```
+invitation/
+├── vanshika-invitation/   Vanshika's mehndi invitation (React + Vite)
+├── chiransh-invitation/   Chiransh & Vanshika wedding invitation (React + Vite)
+└── .github/workflows/     GitHub Pages deploy (builds vanshika-invitation)
+```
+
+## Run an invitation
 
 ```bash
+cd vanshika-invitation    # or chiransh-invitation
 npm install
 npm run dev
 ```
-
-## Build
-
-```bash
-npm run build
-```
-
-The output goes to `dist/`.
-
-## Deploy to GitHub Pages
-
-The workflow in `.github/workflows/deploy.yml` builds and publishes the site on every push to `main`. In the repository, go to **Settings → Pages** and set **Source** to **GitHub Actions** once.
-
-Edit the text in `src/App.jsx` and the styles in `src/styles.css`. Images are in `public/`.

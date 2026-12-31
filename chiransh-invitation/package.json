@@ -1,0 +1,22 @@
+{
+  "name": "chiransh-invitation",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node scripts/copy-invitation.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "framer-motion": "^15.0.4",
+    "lenis": "^1.3.32",
+    "lucide-react": "^1.98.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}
